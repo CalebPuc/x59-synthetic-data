@@ -1,0 +1,14 @@
+# large or regenerable artifacts: keep out of git
+data/fgvc/
+data/x59/raw/
+data/x59/review/
+data/synthetic/
+logs/*
+!logs/.gitkeep
+results/preds/
+
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env

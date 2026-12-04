@@ -1,0 +1,9 @@
+{
+  "chosen_lr": 0.0003,
+  "mean_val_macro_f1_by_lr": {
+    "0.0001": 0.9490318888872837,
+    "0.0003": 0.9624936203624943,
+    "0.001": 0.9111318137248909
+  },
+  "note": "chosen on validation data only; test data never used for this choice"
+}
