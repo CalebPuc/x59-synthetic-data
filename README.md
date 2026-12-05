@@ -32,8 +32,8 @@ Single run: `python -m src.train_classifier --shots 10 --method lora_clip --rati
 
 ## Video Links
 
-- Demo (3–5 min): [videos/demo.mp4](videos/demo.mp4)
-- Technical walkthrough (5–10 min): [videos/walkthrough.mp4](videos/walkthrough.mp4)
+- Demo (3–5 min): [videos/demo.mp4](videos/demo.mp4) or [YouTube Link](https://youtu.be/6ssPD6f13lA)
+- Technical walkthrough (5–10 min): [videos/walkthrough.mp4](videos/walkthrough.mp4) or [YouTube Link](https://youtu.be/8nIz_Az_LIs)
 
 ## Evaluation
 
